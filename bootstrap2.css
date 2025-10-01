@@ -1,0 +1,120 @@
+body {
+    background:#c2ebfa;
+    align-items: center;
+    justify-content: center;
+    height: 100vh;
+    margin: 0;
+
+}
+nav.navbar {
+    background-image: url('https://i.pinimg.com/originals/79/ba/f7/79baf75f68a8f6151a05af80a6ebb480.jpg'); /* Ganti dengan link background kamu */
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+    color: white;
+    font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-weight: bold;
+    margin-bottom: 20px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+nav.navbar a {
+    color: white !important;
+}
+
+nav.navbar .nav-link:hover {
+    text-decoration: underline;
+}
+.my-button{
+    background-color: rgb(90, 89, 89);
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+h2 {
+    color: rgb(247, 246, 246);
+    text-align: center;
+    margin-bottom: 10px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-weight: bold;
+    font-size: 24px;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.1);
+
+}
+.card {
+            width: 30%;
+            float: left;
+            margin: 0 1.5% 20px;
+            background-color: rgb(246, 242, 242);
+            border: 1px solid #ddd;
+            border-radius: 5px;
+            text-align: center;
+            box-shadow: 0 2px 5px rgba(85, 85, 85, 0.1);
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+        .card img {
+            width: 100%;
+            object-fit: cover;
+            border-top-left-radius: 5px;
+            border-top-right-radius: 5px;
+        }
+        .card-content {
+            padding: 15px;
+        }
+        
+        .card h2 {
+            margin-bottom: 10px;
+            color: #0f0f0f;
+        }
+        
+        .card p {
+            color: #0a0a0a;
+            line-height: 1.5;
+        }
+        .card:hover {
+            transform: scale(1.03);
+            
+        }
+        /* Footer */
+        .footer {
+            background: transparent;
+            color: rgb(16, 16, 16);
+            text-align: center;
+            padding: 20px;
+            clear: both;
+            margin-top: 20px;
+        }
+        /* Media Queries untuk Responsivitas */
+        
+        /* Tablet */
+        @media screen and (max-width: 992px) {
+            .card {
+                width: 47%;
+                margin: 0 1.5% 20px;
+            }
+        }
+        
+        /* Mobile */
+        @media screen and (max-width: 600px) {
+            .navbar a {
+                float: none;
+                display: block;
+                text-align: left;
+                width: 100%;
+            }
+            
+            .card {
+                width: 100%;
+                margin: 0 0 20px;
+                float: none;
+            }
+            
+            .container {
+                margin-top: 150px;
+            }
+        }
+        
+        
